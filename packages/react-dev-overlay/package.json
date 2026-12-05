@@ -21,7 +21,7 @@
   "dependencies": {
     "@babel/code-frame": "8.0.6",
     "@types/babel__code-frame": "7.27.0",
-    "anser": "2.3.5",
+    "anser": "2.3.6",
     "chalk": "6.0.1",
     "css.escape": "1.5.1",
     "data-uri-to-buffer": "8.0.0",
