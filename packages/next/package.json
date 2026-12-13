@@ -173,7 +173,7 @@
     "@types/ws": "8.18.2",
     "@vercel/ncc": "0.45.1",
     "@vercel/nft": "1.11.22",
-    "acorn": "8.19.0",
+    "acorn": "8.19.2",
     "ajv": "8.20.0",
     "amphtml-validator": "1.0.38",
     "anser": "2.3.6",
