@@ -125,7 +125,7 @@
     "@babel/types": "8.1.8",
     "@edge-runtime/primitives": "6.0.0",
     "@hapi/accept": "6.0.3",
-    "@napi-rs/cli": "3.12.0",
+    "@napi-rs/cli": "3.13.0",
     "@napi-rs/triples": "2.2.1",
     "@next/polyfill-module": "16.4.6",
     "@next/polyfill-nomodule": "16.4.6",
