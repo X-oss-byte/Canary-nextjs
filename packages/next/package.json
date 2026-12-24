@@ -130,7 +130,7 @@
     "@next/polyfill-module": "16.5.3",
     "@next/polyfill-nomodule": "16.4.6",
     "@next/react-dev-overlay": "14.1.4",
-    "@next/react-refresh-utils": "16.4.6",
+    "@next/react-refresh-utils": "16.5.3",
     "@next/swc": "13.1.6",
     "@segment/ajv-human-errors": "2.16.0",
     "@taskr/clear": "1.1.0",
