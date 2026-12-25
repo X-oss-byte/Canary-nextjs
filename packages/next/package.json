@@ -270,7 +270,7 @@
     "stream-browserify": "3.0.0",
     "stream-http": "3.2.0",
     "string-hash": "1.1.3",
-    "string_decoder": "1.3.0",
+    "string_decoder": "1.4.0",
     "strip-ansi": "7.2.0",
     "tar": "8.0.2",
     "taskr": "1.1.0",
