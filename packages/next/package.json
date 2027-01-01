@@ -188,7 +188,7 @@
     "buffer": "6.0.3",
     "bytes": "3.1.2",
     "chalk": "6.0.1",
-    "ci-info": "watson/ci-info#31e5ea3232381baf41ccbf87234fac6c35d689dc",
+    "ci-info": "watson/ci-info#2bb887c01603904863c5b84aecfad0d321faecc5",
     "cli-select": "1.1.2",
     "client-only": "0.0.1",
     "comment-json": "5.0.0",
