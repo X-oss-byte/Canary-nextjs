@@ -41,7 +41,7 @@
     "@vercel/ncc": "0.45.1",
     "async-retry": "1.3.3",
     "chalk": "6.0.1",
-    "ci-info": "watson/ci-info#2bb887c01603904863c5b84aecfad0d321faecc5",
+    "ci-info": "watson/ci-info#1c2bb1723161d401513fd7557c908b7cdd194abe",
     "commander": "15.1.0",
     "conf": "16.0.0",
     "cpy": "13.2.3",
